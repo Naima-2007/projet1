@@ -1,0 +1,154 @@
+header{
+background-color: rgb(85, 5, 92);
+color: black;
+padding: 25px;
+height: 60px;
+
+}
+#logo{
+    float: left;
+    text-decoration: none;
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+    font-weight: bolder;
+   color: white;
+    
+}
+
+a:hover{
+    font-size: 25px;
+    color: rgb(185, 42, 154);
+}
+nav{
+    float: right;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul{
+    list-style: none;
+  float: left;
+}
+ul li{
+    display: inline-block;
+}
+ul li a{
+    color: white;
+    font-size: 20px;
+    font-style: oblique;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 10px;
+}
+
+
+#section1{
+  color: rgb(58, 56, 56);
+  background-color: rgb(241, 245, 250);
+    justify-content: space-between;
+    align-items: center;
+   width: 2500;
+  padding: 200px;
+  text-decoration: none;
+  font-size: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: italic;
+}
+
+.bt{
+    border-radius: 25px;
+    background-color: rgb(61, 2, 35);
+  color: white;
+    text-decoration: none;
+    font-weight: 600;
+width: 50px;
+padding: 15px 25px;
+}
+
+#section2{
+   background-color: black;
+    justify-content: space-between;
+    align-items: center;
+   color: white;
+    padding: 100px;
+ 
+
+}
+#red{
+ font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ font-size: 25px;
+ color: rgb(115, 62, 158);
+ position: absolute;
+top: 760px;
+right: 500px;
+} 
+.p{
+  color: rgb(126, 122, 122);
+}
+
+#lesimages{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     
+     
+      font-size: 20px;
+      
+   
+}
+
+.tpp1{
+ width: 350px;
+    height: 300px;
+     border-radius: 10px;
+}
+.tpp2{
+    width: 350px;
+    height: 300px;
+     border-radius: 10px;
+}
+.tpp3{
+    width: 350px;
+    height: 300px;
+     border-radius: 10px;
+}
+.image1{
+  background-color: rgb(24, 22, 22);
+    border-radius: 10px;
+    
+}
+.image2{
+   background-color: rgb(24, 22, 22);
+     border-radius: 10px;
+}
+.image3{
+   
+    background-color: rgb(24, 22, 22);
+     border-radius: 10px;
+} .button{
+ color: white;
+  background-color: rgb(115, 12, 212);
+  padding: 20px 80px;
+  border-radius: 10px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-size: 20px;
+font-weight: bolder;
+}
+.button:hover{
+  font-size: 15px;
+  color: black;
+}
+
+#section3{
+  background-color: rgb(7, 5, 5);
+  color: rgb(92, 93, 94); padding: 40px;
+  
+}
+#colone{
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.titre{
+  color: rgb(114, 12, 209);
+}
